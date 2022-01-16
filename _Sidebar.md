@@ -1,6 +1,7 @@
 ## Table of Contents
 
 - [[Home]]
+- [[accepted-ADR0001-Use_Decision_Records]]
 - [[Folder1]]
 - [[Folder2]]
 
