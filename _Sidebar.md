@@ -10,3 +10,19 @@
 - [[subpage1]]
 - [[subpage2]]
 - [Custom Name](subpage3)
+
+# Level 1
+
+- [[subpage1]]
+
+## Level 2
+
+- [[subpage2]]
+
+### Level 3
+
+- Test 3
+
+#### Level 4
+
+- Test 4
