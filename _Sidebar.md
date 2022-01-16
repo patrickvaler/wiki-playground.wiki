@@ -8,4 +8,4 @@
 
 - [[subpage1]]
 - [[subpage2]]
-- [[Folder2/subpage2]]
+- [Custom Name](subpage3)
